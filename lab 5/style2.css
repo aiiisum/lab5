@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f5f5f5;
+    font-family: sans-serif;
+}
+
+.margin-box {
+    width: 350px;
+    border: 1px dashed #000;
+    padding: 20px;
+    text-align: center;
+}
+
+.border-box {
+    background-color: #10a37f;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+.padding-box {
+    background-color: #e0e0e0;
+    padding: 30px;
+    color: black;
+}
+
+.content-box {
+    background-color: white;
+    border: 1px dashed #666;
+    padding: 20px;
+}
